@@ -80,7 +80,3 @@ Para inspeccionar el flujo de acciones instale la extensión **Redux DevTools** 
 | `state/catalog/catalog.feature.spec.ts` | Estados de carga y selector de filtrado |
 | `state/cart/cart.effects.spec.ts` | Effect de reserva con dobles de prueba del API (sin red ni DOM) |
 
-## Enlaces
-
-- Video de demostración: _[agregar enlace]_
-- Documento de la entrega: _[agregar enlace]_
